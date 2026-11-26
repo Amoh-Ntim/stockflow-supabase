@@ -1,0 +1,14 @@
+# Supabase local state and secrets
+supabase/.temp/
+supabase/.branches/
+supabase/.env
+.env
+.env.*
+*.local
+
+# Local results and editor/OS files
+results/
+*.log
+.DS_Store
+.vscode/
+.idea/
